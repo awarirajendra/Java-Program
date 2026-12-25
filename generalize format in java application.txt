@@ -1,0 +1,7 @@
+access specifier class classname
+{
+public static void main(String args[])
+{
+Write here your logics
+}
+}
